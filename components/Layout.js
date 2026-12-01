@@ -8,15 +8,15 @@ export default function Layout({ children }) {
         <>
             <Head>
                 <title>Scandinavian Tree</title>
-                <link rel="icon" href="/favicon.ico" />
+                <link rel = "icon" href = "/favicon.ico" />
             </Head>
             <Navbar />
             
-            <main className ="relative">
+            <main className = "relative">
                 { children }
             </main>
 
-            <Footer year={2023} />
+            <Footer year = {2026} />
         </>
     );
 }
