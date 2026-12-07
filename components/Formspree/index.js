@@ -93,7 +93,7 @@ export default function ContactForm() {
                 htmlFor="name"
                 className = { label_style }
             >
-                email
+                Name
             </label>
             <input
                 id = "name"
@@ -111,7 +111,7 @@ export default function ContactForm() {
                 htmlFor="email"
                 className = { label_style }
             >
-                email
+                Email
             </label>
             <input
                 id = "email"
@@ -130,7 +130,7 @@ export default function ContactForm() {
                 htmlFor="message"
                 className = { label_style }
             >
-                message
+                Message
             </label>
             <textarea
                 id = "message"

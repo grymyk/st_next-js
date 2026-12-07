@@ -14,7 +14,7 @@ export default function Products() {
       title: 'small',
       params: {
           height: 'height: 22 sm',
-          branch: 'branch: 5 peaces'
+          branch: 'branches: 5 pieces'
       },
 
       id: '1'
@@ -30,7 +30,7 @@ export default function Products() {
       title: 'big',
       params: {
           height: 'height: 1 m',
-          branch: 'branch: 17 peaces'
+          branch: 'branches: 17 pieces'
       },
 
       id: '2'

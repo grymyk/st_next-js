@@ -35,7 +35,7 @@ export default function Menu() {
         }, {
             url: '/former',
             id: 2,
-            title: 'Former',
+            title: 'Builder',
             active_cls: '',
         }, {
             url: '/products',
@@ -72,7 +72,5 @@ export default function Menu() {
                 isOpen = { isOpen }
             />
         </>
-        
-
     )
 }

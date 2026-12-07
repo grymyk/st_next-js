@@ -3,12 +3,9 @@ import about_bg from '../../public/img/about_bg.jpg'
 
 export default function Home() {
   const heading = `NATURAL AND FUNCTIONAL
-    STYLE OF NORDIC COUNTRIES CANDECORATE
+    STYLE OF NORDIC COUNTRIES CAN DECORATE
     YOUR HOME OR BE AN ELEGANT GIFT.
-    ALL TREES AREHANDMADE IN UKRAINE
-    FROM ENVIRONMENTAL-FRIENDLY WOOD
   `
-
   const heading_cls = `h-72 overflow-hidden
       w-[60%] mt-[32px] mx-auto mb-[64px] leading-[48px]
       md:w-[40%] absolute top-[25%] left-[25%]

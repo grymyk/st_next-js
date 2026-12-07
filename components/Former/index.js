@@ -86,11 +86,10 @@ function Former() {
 
     return (
         <>
-            <h2>Former</h2>
+            <h2>design your tree</h2>
             <div className = "relative pt-10">
                 <Input
                     params = { measure }
-            
                     onBntClick = { handleBtnClick }
                     onInputChange = { handleInputChange }
                     onResetBnt = { handleResetBtnClick }

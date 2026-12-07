@@ -6,7 +6,7 @@ export default function Footer({year}) {
       <SocialMedia />
       
       <p className="leading-normal my-5">
-        Copyright ©{year} All rights reserved
+        ©{year} Scandinavian Tree. All rights reserved.
       </p>
 
     </div>
